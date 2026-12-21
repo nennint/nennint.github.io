@@ -8,47 +8,115 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Lato:wght@400&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 <div class="book">
-<main class="page home">
+<section id="home" class="page home">
 <p class="eyebrow">Nennin Toure · DMST 103 · Fall 2026</p>
 <div class="home-grid">
-<div>
+<div class="home-text">
 <h1>Through the<br><span>Campus Lens</span></h1>
 <p class="intro">Hi, I'm Nennin Toure, a junior at the University of Rochester studying Computer Science and Digital Media Studies.</p>
 <p class="statement">Every project in this portfolio starts in the same setting: school. Campus is a place I move through every day without really looking at it, so this semester I used each project to see it from a different angle. Depending on the time of day, the mood I bring and the people around me, the same place can feel eerie, playful, exhausting or full of life. Together, these projects show that student life is never just one thing. It changes with the way you look at it.</p>
 </div>
-<div class="polaroids">
-<a class="polaroid p1" href="campus-nightmares.html">
-<span class="tape"></span>
-<span class="frame"><img src="assets/images/campus-nightmares/photo-2.jpg" alt="Empty campus bus at night"></span>
-<span class="caption">nightmares</span>
-</a>
-<a class="polaroid p2" href="plastic-hearts.html">
-<span class="tape"></span>
-<span class="frame"><img src="assets/images/plastic-hearts/album-cover.jpg" alt="Plastic Hearts album cover"></span>
-<span class="caption">plastic hearts</span>
-</a>
-<a class="polaroid p3" href="student-life.html">
-<span class="tape"></span>
-<span class="frame"><img src="assets/images/student-life/video-still.jpg" alt="Still from the Student Life video"></span>
-<span class="caption">student life</span>
-</a>
+<div class="home-side">
+<div class="portrait reveal">
+<div class="frame"><img src="assets/images/home/nennin.jpg" alt="Portrait of Nennin Toure"></div>
+</div>
+<div class="contact reveal">
+<h2>Contact</h2>
+<p><span>Email</span><a href="mailto:ntoure2@u.rochester.edu">ntoure2@u.rochester.edu</a></p>
+<p><span>LinkedIn</span><a href="https://www.linkedin.com/in/nennin-toure" target="_blank" rel="noopener">linkedin.com/in/nennin-toure</a></p>
+</div>
 </div>
 </div>
 <nav class="home-links" aria-label="Projects">
-<a href="campus-nightmares.html">Campus Nightmares<span>&gt;</span></a>
-<a href="plastic-hearts.html">Plastic Hearts<span>&gt;</span></a>
-<a href="student-life.html">Student Life<span>&gt;</span></a>
+<a href="#campus-nightmares">Campus Nightmares</a>
+<a href="#plastic-hearts">Plastic Hearts</a>
+<a href="#student-life">Student Life</a>
 </nav>
-</main>
-<nav class="tabs home-tabs" aria-label="Chapters">
-<a class="tab active" href="index.html" aria-current="page">Home</a>
-<a class="tab" href="campus-nightmares.html">Campus Nightmares</a>
-<a class="tab" href="plastic-hearts.html">Plastic Hearts</a>
-<a class="tab" href="student-life.html">Student Life</a>
-</nav>
+</section>
+<section id="campus-nightmares" class="page nightmares">
+<p class="eyebrow">Chapter 1 · Photography + Twine</p>
+<h1>Campus Nightmares</h1>
+<p class="lead reveal">After dark, the places we walk through every day stop feeling familiar. An empty bus, a stairwell, a hole in a brick wall, a light buzzing in the trees. These photos and my Twine game look at the campus when no one else is around, where nothing is actually there but everything feels like it could be.</p>
+<p class="credit">Photographed with iPhone 14 Plus · Edited in Adobe Photoshop</p>
+<h2 class="section-label">01 / Photo series</h2>
+<div class="photo-row stagger">
+<div class="zoom"><img src="assets/images/campus-nightmares/photo-1.jpg" alt="Dark library stacks with one light at the end"></div>
+<div class="zoom"><img src="assets/images/campus-nightmares/photo-2.jpg" alt="Empty bus with teal seats at night"></div>
+<div class="zoom"><img src="assets/images/campus-nightmares/photo-3.jpg" alt="Closed elevator doors in a dim hallway"></div>
+<div class="zoom"><img src="assets/images/campus-nightmares/photo-4.jpg" alt="Face hidden in a hole in a brick wall"></div>
+<div class="zoom"><img src="assets/images/campus-nightmares/photo-5.jpg" alt="Lamp glowing through dark trees"></div>
 </div>
+<h2 class="section-label">02 / GIFs</h2>
+<div class="gif-row stagger">
+<div class="zoom"><img src="assets/gifs/gif-1.gif" alt="GIF 1"></div>
+<div class="zoom"><img src="assets/gifs/gif-2.gif" alt="GIF 2, a hallway in blue light"></div>
+<div class="zoom"><img src="assets/gifs/gif-3.gif" alt="GIF 3, the hole in the brick wall"></div>
+</div>
+<h2 class="section-label">03 / Twine game</h2>
+<div class="game-card reveal">
+<div class="zoom"><img src="assets/images/campus-nightmares/the-final-cover.jpg" alt="Cover of The Final"></div>
+<div>
+<h2>The Final</h2>
+<p>It's 9:34 PM. Your design final is due on Blackboard at 11:59. Get the flash drive, scan your picture, and submit before the storm, the locked doors, or the wandering figures stop you.</p>
+<p class="quote">"Keep your eye on the clock."</p>
+<div class="play-row">
+<a class="play" href="https://nennin.itch.io/dmst-103-the-final" target="_blank" rel="noopener">Play on itch.io</a>
+<span>Password: dmst103.nennin</span>
+</div>
+</div>
+</div>
+</section>
+<section id="plastic-hearts" class="page hearts">
+<p class="eyebrow">Chapter 2 · Graphic Design</p>
+<div class="hearts-title reveal">
+<h1 style="margin:0"><img src="assets/images/plastic-hearts/plastic-hearts-title.png" alt="Plastic Hearts"></h1>
+<svg class="sparkle s1" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0 L22 18 L40 20 L22 22 L20 40 L18 22 L0 20 L18 18 Z"/></svg>
+<svg class="sparkle s2" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0 L22 18 L40 20 L22 22 L20 40 L18 22 L0 20 L18 18 Z"/></svg>
+<svg class="sparkle s3" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0 L22 18 L40 20 L22 22 L20 40 L18 22 L0 20 L18 18 Z"/></svg>
+</div>
+<div class="hearts-grid">
+<div class="album zoom reveal"><img src="assets/images/plastic-hearts/album-cover.jpg" alt="Plastic Hearts album cover by Lovebyte"></div>
+<div class="hearts-text reveal">
+<p class="artist">Lovebyte</p>
+<p>Plastic Hearts is an album cover for Lovebyte, an artist I created with a Y2K, techy concept in mind. Music is a big part of student life: it plays in our headphones on the walk to class, through late study sessions and in dorm rooms with friends. This project looks through the campus lens at that soundtrack, imagining the kind of album a student would have on repeat. The names play off each other: "plastic" and "byte" twist the softer words "hearts" and "love." For the final cover I stepped away from the dark campus theme and went bright, using a pop-colored Y2K silhouette caught mid-motion against an open sky, with hot pink script cutting across it.</p>
+<div class="details">
+<div>
+<h3>Palette</h3>
+<div class="swatches" aria-label="Sky blue, deep blue, hot pink, white">
+<span style="background:#abe1f7"></span><span style="background:#07456b"></span><span style="background:#fd2973"></span><span style="background:#ffffff"></span>
+</div>
+</div>
+<div>
+<h3>Made in</h3>
+<p>Adobe Illustrator</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="student-life" class="page life">
+<p class="eyebrow">Chapter 3 · Experimental Video</p>
+<h1>Student Life</h1>
+<div class="film reveal">
+<div class="screen">
+<video controls preload="metadata" poster="assets/images/student-life/video-still.jpg">
+<source src="assets/video/student-life.mp4" type="video/mp4">
+</video>
+</div>
+</div>
+<div class="life-bottom reveal">
+<div>
+<p class="keywords">Hours · Moments · Balance</p>
+<p class="life-credit">Filmed on iPhone 14 Plus · Edited in CapCut and Adobe Premiere Pro</p>
+</div>
+<p>Student life moves between two stages. There are the hours: long stretches of studying, work and stress. And there are the moments: time with friends and family, and the laughter that makes those hours worth it. This video is about the balance between the two, and how even the longest hours come with moments that matter.</p>
+</div>
+</section>
+</div>
+<script src="js/script.js"></script>
 </body>
 </html>
